@@ -43,4 +43,3 @@ sum += i;
 last = i;
 if (sum > 100) break;      
 console.log(last, sum); // 17 108
-

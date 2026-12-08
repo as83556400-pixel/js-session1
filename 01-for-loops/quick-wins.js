@@ -23,4 +23,4 @@ console.log(total); // output: 5050
 for (let i = 0; i < 3; i++) { }
 console.log(i);
 
-// The output will be an error because 'i' is declared with 'let' inside the for loop, which means it has block scope and is not accessible outside of the loop.
+// The output will be an error because 'i' is declared with 'let' inside the for loop, which means it has block scope and is not accessible outside of the l
